@@ -5,12 +5,9 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  NODE_OPTIONS = "--max_old_space_size=4096"
 
 [[redirects]]
   from = "/*"
   to = "/.netlify/functions/render/:splat"
   status = 200
-
-# Note: This project is optimized for Vercel (see vite.config.ts with nitro preset: "vercel")
-# For best results, deploy to Vercel instead of Netlify
-# If deploying to Netlify, you may need to adjust the Nitro preset in vite.config.ts to "netlify"
