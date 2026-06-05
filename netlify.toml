@@ -1,13 +1,15 @@
+# ⚠️ تحذير: هذا المشروع مصمم لـ Vercel وليس Netlify
+# للحصول على أفضل تجربة، يُنصح بشدة بالنشر على Vercel بدلاً من Netlify
+
+# إذا كنت تريد استخدام Netlify على أي حال:
+# 1. غيّر nitro preset في vite.config.ts إلى "netlify"
+# 2. عدّل الإعدادات أدناه حسب الحاجة
+# 3. قد تواجه مشاكل في الأداء والتوافق
+
 [build]
   command = "npm run build"
   publish = ".output/public"
-  functions = ".output/server"
 
 [build.environment]
   NODE_VERSION = "20"
   NODE_OPTIONS = "--max_old_space_size=4096"
-
-[[redirects]]
-  from = "/*"
-  to = "/.netlify/functions/render/:splat"
-  status = 200
