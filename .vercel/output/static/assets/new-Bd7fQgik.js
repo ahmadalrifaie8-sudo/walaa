@@ -1,0 +1,1 @@
+import{j as o}from"./index-BjcTwt9Z.js";import{C as t}from"./CampaignEditor-n-yNCFV8.js";import"./WalletCardPreview-DZkAaPej.js";import"./users-Dtr5BIjJ.js";const e=()=>o.jsx(t,{mode:"create"});export{e as component};
